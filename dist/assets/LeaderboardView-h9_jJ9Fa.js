@@ -1,0 +1,2 @@
+import{A as l}from"./AppLayout-DeCBzrHW.js";import{y as r,z as e,o as s,k as t}from"./vendor-DCyzic3L.js";import"./index-BtsBHBrP.js";const i={__name:"LeaderboardView",setup(o){return(p,a)=>(s(),r(l,null,{header:e(()=>[...a[0]||(a[0]=[t("div",null,[t("h1",null,"직원 리더보드"),t("p",{class:"subtitle"},"운동 참여 상위 직원을 확인하세요")],-1)])]),default:e(()=>[a[1]||(a[1]=t("div",{class:"card"},[t("h2",null,"직원 리더보드"),t("p",null,"곧 업데이트 예정입니다.")],-1))]),_:1}))}};export{i as default};
+//# sourceMappingURL=LeaderboardView-h9_jJ9Fa.js.map

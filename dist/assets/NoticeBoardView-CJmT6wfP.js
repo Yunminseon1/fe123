@@ -1,0 +1,2 @@
+import{A as e}from"./AppLayout-DeCBzrHW.js";import{y as o,z as a,o as r,k as t}from"./vendor-DCyzic3L.js";import"./index-BtsBHBrP.js";const d={__name:"NoticeBoardView",setup(s){return(p,l)=>(r(),o(e,null,{header:a(()=>[...l[0]||(l[0]=[t("div",null,[t("h1",null,"공지사항"),t("p",{class:"subtitle"},"회사 공지사항을 확인하세요")],-1)])]),default:a(()=>[l[1]||(l[1]=t("div",{class:"card"},[t("h2",null,"공지사항 게시판"),t("p",null,"곧 업데이트 예정입니다.")],-1))]),_:1}))}};export{d as default};
+//# sourceMappingURL=NoticeBoardView-CJmT6wfP.js.map

@@ -1,0 +1,2 @@
+import{A as s}from"./AppLayout-DeCBzrHW.js";import{y as a,z as l,o as r,k as t}from"./vendor-DCyzic3L.js";import"./index-BtsBHBrP.js";const m={__name:"DepartmentsView",setup(o){return(p,e)=>(r(),a(s,null,{header:l(()=>[...e[0]||(e[0]=[t("div",null,[t("h1",null,"부서별 랭킹"),t("p",{class:"subtitle"},"부서별 운동 참여율과 성과를 확인하세요")],-1)])]),default:l(()=>[e[1]||(e[1]=t("div",{class:"card"},[t("h2",null,"부서별 랭킹 대시보드"),t("p",null,"곧 업데이트 예정입니다.")],-1))]),_:1}))}};export{m as default};
+//# sourceMappingURL=DepartmentsView-BRIsZis2.js.map

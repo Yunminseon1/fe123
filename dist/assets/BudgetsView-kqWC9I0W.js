@@ -1,0 +1,2 @@
+import{A as e}from"./AppLayout-DeCBzrHW.js";import{y as a,z as s,o as r,k as t}from"./vendor-DCyzic3L.js";import"./index-BtsBHBrP.js";const d={__name:"BudgetsView",setup(o){return(u,l)=>(r(),a(e,null,{header:s(()=>[...l[0]||(l[0]=[t("div",null,[t("h1",null,"복지 예산"),t("p",{class:"subtitle"},"복지 예산 사용 내역을 관리하세요")],-1)])]),default:s(()=>[l[1]||(l[1]=t("div",{class:"card"},[t("h2",null,"복지 예산 관리"),t("p",null,"곧 업데이트 예정입니다.")],-1))]),_:1}))}};export{d as default};
+//# sourceMappingURL=BudgetsView-kqWC9I0W.js.map

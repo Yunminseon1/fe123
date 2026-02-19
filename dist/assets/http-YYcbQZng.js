@@ -1,0 +1,2 @@
+var a,o;const u=((o=(a=import.meta)==null?void 0:a.env)==null?void 0:o.VITE_API_BASE)??"http://localhost:8080";async function h(n,{method:r="GET",headers:i={},body:s}={}){const e=await fetch(`${u}${n}`,{method:r,headers:{"Content-Type":"application/json",...i},body:s?JSON.stringify(s):void 0}),t=await e.json().catch(()=>null);if(!e.ok){const c=(t==null?void 0:t.message)??`HTTP ${e.status}`;throw new Error(c)}return(t==null?void 0:t.data)??t}function f(n){return{"X-Session-Id":n}}export{h as r,f as w};
+//# sourceMappingURL=http-YYcbQZng.js.map

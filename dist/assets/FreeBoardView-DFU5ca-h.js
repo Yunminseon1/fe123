@@ -1,0 +1,2 @@
+import{A as r}from"./AppLayout-DeCBzrHW.js";import{y as a,z as l,o as s,k as t}from"./vendor-DCyzic3L.js";import"./index-BtsBHBrP.js";const d={__name:"FreeBoardView",setup(o){return(p,e)=>(s(),a(r,null,{header:l(()=>[...e[0]||(e[0]=[t("div",null,[t("h1",null,"자유게시판"),t("p",{class:"subtitle"},"자유롭게 소통하세요")],-1)])]),default:l(()=>[e[1]||(e[1]=t("div",{class:"card"},[t("h2",null,"자유게시판"),t("p",null,"곧 업데이트 예정입니다.")],-1))]),_:1}))}};export{d as default};
+//# sourceMappingURL=FreeBoardView-DFU5ca-h.js.map
